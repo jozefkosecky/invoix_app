@@ -1487,6 +1487,32 @@
             "Opravená chyba, pri ktorej sa prázdne pole Počet čísel za desatinnou čiarkou v rámci ceny výrobku uložilo ako 0. Teraz ho treba vyplniť."
         ]
       }
+    },
+    {
+    "date": "2026-11-29",
+    "version": "1.3.50",
+    "required": false,
+    "changes": {
+        "warnings": [
+            "Túto aktualizáciu odporúčame nainštalovať čo najskôr, ešte pred vystavovaním faktúr."
+        ],
+        "news": [
+            "Dodací list môže mať po novom viac vzorov, napríklad vzor bez cien pre odberateľov, ktorí na dodacom liste nechcú vidieť ceny. Každému vzoru vyberiete v časti Kto ho dostane spoločnosti alebo zákazníkov, ktorí ho dostanú. Ostatní dostanú ako doteraz Hlavný vzor.",
+            "Vzory nájdete v Objednávkach: Nastavenia objednávok, karta Dodacie listy, Vzhľad dodacieho listu, tlačidlo Prispôsobiť."
+        ],
+        "news_sections": [
+            {
+                "title": "Vzory dodacieho listu",
+                "items": [
+                    "Dodací list môže mať po novom viac vzorov, napríklad vzor bez cien pre odberateľov, ktorí na dodacom liste nechcú vidieť ceny. Každému vzoru vyberiete v časti Kto ho dostane spoločnosti alebo zákazníkov, ktorí ho dostanú. Ostatní dostanú ako doteraz Hlavný vzor.",
+                    "Vzory nájdete v Objednávkach: Nastavenia objednávok, karta Dodacie listy, Vzhľad dodacieho listu, tlačidlo Prispôsobiť."
+                ]
+            }
+        ],
+        "fixed_bugs": [
+            "Drobné opravy a úpravy na faktúrach a súpiskách."
+        ]
+      }
     }
   ]
 }
