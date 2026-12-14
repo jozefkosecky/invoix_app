@@ -1513,6 +1513,109 @@
             "Drobné opravy a úpravy na faktúrach a súpiskách."
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "version": "1.3.51",
+      "required": false,
+      "changes": {
+        "warnings": [
+          "Od 1. 1. 2027 bude dátum vystavenia faktúr u platiteľa DPH najskôr dnešný, lebo e-faktúra je vystavená v deň, keď ju odovzdáte poštárovi. Do 31. 12. 2026 je možné zvoliť aj starší dátum."
+        ],
+        "news": [
+          "Faktúra sa opravuje položkou Opraviť faktúru v Akciách alebo cez pravé tlačidlo. Na výber je Dobropis, keď je na faktúre viac, ako má byť, napríklad vrátený tovar alebo zľava, a Storno a nová faktúra, keď faktúra nemala vzniknúť alebo má zlé údaje. Treba mať zapnuté Povoliť vystavovanie dobropisov.",
+          "Výrobky do dobropisu sa vyberajú v okne Pridať z faktúry s cenou z faktúry. Dobropis sa tlačí s položkami ako faktúra a vypláca sa platobným príkazom.",
+          "Storno vráti celý zvyšok faktúry a jej objednávky uvoľní na novú faktúru. Storno sa nedá zmazať.",
+          "Hromadné dobropisy rátajú zľavu zo zvyšku faktúr po predošlých dobropisoch. Faktúru s dobropisom nie je možné zmazať samostatne.",
+          "Vo Faktúrach je nový stĺpec Úhrada so stavom Neuhradené, Čiastočne, Uhradené alebo Po splatnosti a filtre podľa neho. Kto úhrady nesleduje, vypne ich v Nastaveniach v časti Faktúry a doklady položkou Sledovať úhrady faktúr.",
+          "Úhrada sa zapisuje kliknutím na stav úhrady, viacerým faktúram naraz v ponuke Ďalšie akcie položkou Zapísať úhradu. Dobropis je možné k faktúre započítať alebo zapísať jeho vrátenie.",
+          "V menu je nová položka Prehľady s Knihou faktúr, Knihou objednávok a Odberom zákazníkov. Každý prehľad je možné vytlačiť aj uložiť do Excelu. Kniha objednávok ukáže aj faktúry za obdobie s ukážkou faktúry.",
+          "Zoznam faktúr je predvolene od najnovšieho dokladu a tlačidlom Najnovšie hore / Najstaršie hore sa dá otočiť. Pribudol filter Druh a ikonou oka pri mesiaci sa zobrazí celý mesiac.",
+          "E-faktúra s dátumom dodania od 1. 1. 2027 sa v PDF tlačí ako OPIS E-FAKTÚRY, lebo daňovým dokladom je e-faktúra u poštára. Dobropis ako OPIS E-DOBROPISU.",
+          "E-faktúru, ktorú odberateľ odmietol, je možné zapísať ako vyriešenú s poznámkou. Pri chybe poštára program ukáže jeho odpoveď, ktorú je možné skopírovať pre podporu.",
+          "XML e-faktúry je bez riadkovania, a preto asi o pätinu menšie.",
+          "Tržby odpočítajú vrátený tovar z dobropisov k faktúram pri vrátených výrobkoch. Stĺpce sa po novom volajú Pôvodne, Zľavy a dobropisy a Bez DPH.",
+          "Karta zákazníka a spoločnosti, Hromadná úprava zákazníkov, Vzhľad dodacieho listu a Vzhľad faktúr sa pri odchode s neuloženými zmenami opýtajú, či ich uložiť.",
+          "Tab a Enter na karte zákazníka a spoločnosti prechádzajú po paneloch, najprv ľavý stĺpec, potom pravý.",
+          "Pri zmene zľavy spoločnosti sa program opýta, či ju zmeniť aj v nevyfakturovaných objednávkach jej prevádzok. V Hromadnej úprave sa zľava meniť nedá.",
+          "Trasu objednávky je možné zmeniť aj po vytlačení dodacieho listu. Súčtový riadok dodacieho listu ukazuje aj súčet výrobkov po jednotkách.",
+          "V tlači Prehľadu výroby sú počet a trasy hneď za názvom výrobku ako na dodacom liste.",
+          "Pohyb na sklade ani inventúra nemôžu mať dátum pred poslednou inventúrou. Inventúra ukáže aj skladové karty bez podskladovej karty a pohybovať sa v nej dá šípkami, Enterom a Tabom.",
+          "Okno programu sa pri spustení otvorí zväčšené a koliesko pri zálohe pri zatváraní sa už nezasekáva.",
+          "Plán výroby je dočasne skrytý, uložené údaje ostávajú."
+        ],
+        "news_sections": [
+          {
+            "title": "Oprava faktúry: dobropis a storno",
+            "items": [
+              "Faktúra sa opravuje položkou Opraviť faktúru v Akciách alebo cez pravé tlačidlo. Na výber je Dobropis, keď je na faktúre viac, ako má byť, napríklad vrátený tovar alebo zľava, a Storno a nová faktúra, keď faktúra nemala vzniknúť alebo má zlé údaje. Treba mať zapnuté Povoliť vystavovanie dobropisov.",
+              "Výrobky do dobropisu sa vyberajú v okne Pridať z faktúry s cenou z faktúry. Dobropis sa tlačí s položkami ako faktúra a vypláca sa platobným príkazom.",
+              "Storno vráti celý zvyšok faktúry a jej objednávky uvoľní na novú faktúru. Storno sa nedá zmazať.",
+              "Hromadné dobropisy rátajú zľavu zo zvyšku faktúr po predošlých dobropisoch. Faktúru s dobropisom nie je možné zmazať samostatne."
+            ]
+          },
+          {
+            "title": "Úhrady faktúr",
+            "items": [
+              "Vo Faktúrach je nový stĺpec Úhrada so stavom Neuhradené, Čiastočne, Uhradené alebo Po splatnosti a filtre podľa neho. Kto úhrady nesleduje, vypne ich v Nastaveniach v časti Faktúry a doklady položkou Sledovať úhrady faktúr.",
+              "Úhrada sa zapisuje kliknutím na stav úhrady, viacerým faktúram naraz v ponuke Ďalšie akcie položkou Zapísať úhradu. Dobropis je možné k faktúre započítať alebo zapísať jeho vrátenie."
+            ]
+          },
+          {
+            "title": "Prehľady",
+            "items": [
+              "V menu je nová položka Prehľady s Knihou faktúr, Knihou objednávok a Odberom zákazníkov. Každý prehľad je možné vytlačiť aj uložiť do Excelu. Kniha objednávok ukáže aj faktúry za obdobie s ukážkou faktúry."
+            ]
+          },
+          {
+            "title": "Faktúry",
+            "items": [
+              "Zoznam faktúr je predvolene od najnovšieho dokladu a tlačidlom Najnovšie hore / Najstaršie hore sa dá otočiť. Pribudol filter Druh a ikonou oka pri mesiaci sa zobrazí celý mesiac."
+            ]
+          },
+          {
+            "title": "E-faktúry",
+            "items": [
+              "E-faktúra s dátumom dodania od 1. 1. 2027 sa v PDF tlačí ako OPIS E-FAKTÚRY, lebo daňovým dokladom je e-faktúra u poštára. Dobropis ako OPIS E-DOBROPISU.",
+              "E-faktúru, ktorú odberateľ odmietol, je možné zapísať ako vyriešenú s poznámkou. Pri chybe poštára program ukáže jeho odpoveď, ktorú je možné skopírovať pre podporu.",
+              "XML e-faktúry je bez riadkovania, a preto asi o pätinu menšie."
+            ]
+          },
+          {
+            "title": "Tržby",
+            "items": [
+              "Tržby odpočítajú vrátený tovar z dobropisov k faktúram pri vrátených výrobkoch. Stĺpce sa po novom volajú Pôvodne, Zľavy a dobropisy a Bez DPH."
+            ]
+          },
+          {
+            "title": "Zákazníci a spoločnosti",
+            "items": [
+              "Karta zákazníka a spoločnosti, Hromadná úprava zákazníkov, Vzhľad dodacieho listu a Vzhľad faktúr sa pri odchode s neuloženými zmenami opýtajú, či ich uložiť.",
+              "Tab a Enter na karte zákazníka a spoločnosti prechádzajú po paneloch, najprv ľavý stĺpec, potom pravý.",
+              "Pri zmene zľavy spoločnosti sa program opýta, či ju zmeniť aj v nevyfakturovaných objednávkach jej prevádzok. V Hromadnej úprave sa zľava meniť nedá."
+            ]
+          },
+          {
+            "title": "Objednávky a sklad",
+            "items": [
+              "Trasu objednávky je možné zmeniť aj po vytlačení dodacieho listu. Súčtový riadok dodacieho listu ukazuje aj súčet výrobkov po jednotkách.",
+              "V tlači Prehľadu výroby sú počet a trasy hneď za názvom výrobku ako na dodacom liste.",
+              "Pohyb na sklade ani inventúra nemôžu mať dátum pred poslednou inventúrou. Inventúra ukáže aj skladové karty bez podskladovej karty a pohybovať sa v nej dá šípkami, Enterom a Tabom."
+            ]
+          },
+          {
+            "title": "Ostatné",
+            "items": [
+              "Okno programu sa pri spustení otvorí zväčšené a koliesko pri zálohe pri zatváraní sa už nezasekáva.",
+              "Plán výroby je dočasne skrytý, uložené údaje ostávajú."
+            ]
+          }
+        ],
+        "fixed_bugs": [
+          "Opravené súčty na obrazovke Faktúry, ktoré neodpočítali dobropisy.",
+          "Opravená hmotnosť výrobku predávaného na kg, ktorá sa na rôznych miestach rátala inak."
+        ]
+      }
     }
   ]
 }
