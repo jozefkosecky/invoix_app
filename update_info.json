@@ -1616,6 +1616,39 @@
           "Opravená hmotnosť výrobku predávaného na kg, ktorá sa na rôznych miestach rátala inak."
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "version": "1.3.52",
+      "required": false,
+      "changes": {
+        "warnings": [],
+        "news": [
+          "Na karte spoločnosti a zákazníka pribudla v Doplnkových nastaveniach voľba Požiadavky na eFaktúru. Pri odberateľovi COOP Jednota v nej zvoľte COOP Jednota, eFaktúra sa potom zostaví po dodacích listoch tak, ako ju COOP Jednota vyžaduje. Nastavte to ešte pred vystavením faktúry.",
+          "Program po zvolení ukáže, ktorým prevádzkam chýba EAN miesta dodania a ktorým výrobkom EAN. Bez EAN miesta dodania sa eFaktúra pre COOP Jednota neodošle.",
+          "Číslo EDI objednávky je možné zapísať v okne objednávky alebo naraz pred odoslaním eFaktúr. Ak vám COOP Jednota EDI objednávky neposiela, vypnite na karte Posiela EDI objednávky.",
+          "eFaktúra za jednu predajňu obsahuje aj názov predajne a jej dodaciu adresu, rovnako jej dobropis a storno.",
+          "eFaktúra s dodaním od 1. 1. 2027 si v tlači nechá nadpis FAKTÚRA a OPIS eFAKTÚRY bude pod ním, rovnako dobropis. Dobropis k faktúre s dodaním do 31. 12. 2026 sa tlačí ako doteraz, aj keď vznikne v roku 2027."
+        ],
+        "news_sections": [
+          {
+            "title": "eFaktúra pre COOP Jednota",
+            "items": [
+              "Na karte spoločnosti a zákazníka pribudla v Doplnkových nastaveniach voľba Požiadavky na eFaktúru. Pri odberateľovi COOP Jednota v nej zvoľte COOP Jednota, eFaktúra sa potom zostaví po dodacích listoch tak, ako ju COOP Jednota vyžaduje. Nastavte to ešte pred vystavením faktúry.",
+              "Program po zvolení ukáže, ktorým prevádzkam chýba EAN miesta dodania a ktorým výrobkom EAN. Bez EAN miesta dodania sa eFaktúra pre COOP Jednota neodošle.",
+              "Číslo EDI objednávky je možné zapísať v okne objednávky alebo naraz pred odoslaním eFaktúr. Ak vám COOP Jednota EDI objednávky neposiela, vypnite na karte Posiela EDI objednávky."
+            ]
+          },
+          {
+            "title": "eFaktúry",
+            "items": [
+              "eFaktúra za jednu predajňu obsahuje aj názov predajne a jej dodaciu adresu, rovnako jej dobropis a storno.",
+              "eFaktúra s dodaním od 1. 1. 2027 si v tlači nechá nadpis FAKTÚRA a OPIS eFAKTÚRY bude pod ním, rovnako dobropis. Dobropis k faktúre s dodaním do 31. 12. 2026 sa tlačí ako doteraz, aj keď vznikne v roku 2027."
+            ]
+          }
+        ],
+        "fixed_bugs": []
+      }
     }
   ]
 }
