@@ -1649,6 +1649,59 @@
         ],
         "fixed_bugs": []
       }
+    },
+    {
+      "date": "2026-12-20",
+      "version": "1.3.53",
+      "required": false,
+      "changes": {
+        "warnings": [
+          "Túto verziu treba nainštalovať do 31.12.2026, kvôli zmenám v rámci eFaktúr."
+        ],
+        "news": [
+          "Hodnoty, ktoré v spotrebe prepíšete, si program pamätá aj bez uloženia. Keď spotrebu zavriete alebo vypadne počítač, pri ďalšom otvorení ponúkne v rozpracovanej pokračovať alebo ju zahodiť.",
+          "Vrátený tovar je možné zapísať korekciou alebo reklamáciou aj do objednávky, v ktorej výrobok nie je. Spolu potom môže ísť pod nulu a suma sa od objednávky odpočíta.",
+          "Na faktúre výrobok v mínuse byť nemôže. Program pri vystavení ukáže, ktoré objednávky treba opraviť.",
+          "Súpis dodacích listov na nových faktúrach ukazuje pri korekcii alebo reklamácii pôvodnú sumu a v zátvorke zmenu.",
+          "V Nastaveniach objednávok je možné zvoliť Otvorenie objednávky dvojklikom. Jeden klik ju potom označí a zaškrtne a v zozname sa dá pohybovať šípkami. Platí pre Riadkové zobrazenie.",
+          "Keď sieť Peppol doručenie nepotvrdí, eFaktúra má stav Nepotvrdené. Neposielajte ju znova ani nevystavujte novú, okno Stav eFaktúry poradí, čo ďalej.",
+          "Okno Stav eFaktúry povie presnejšie, prečo sa eFaktúra nedoručila, a technické podrobnosti pri nej ostanú aj po zavretí výsledku odoslania.",
+          "Pri zápise Doručené inak rozhoduje dátum dodania, nie dátum vystavenia. eFaktúra za dodanie od 1. 1. 2027 musí ísť cez poštára, aj keď ju vystavíte v decembri.",
+          "Riadok pod myšou je v tabuľkách zvýraznený, v objednávke a v sklade aj riadok, do ktorého píšete."
+        ],
+        "news_sections": [
+          {
+            "title": "Spotreba",
+            "items": [
+              "Hodnoty, ktoré v spotrebe prepíšete, si program pamätá aj bez uloženia. Keď spotrebu zavriete alebo vypadne počítač, pri ďalšom otvorení ponúkne v rozpracovanej pokračovať alebo ju zahodiť."
+            ]
+          },
+          {
+            "title": "Objednávky a vrátený tovar",
+            "items": [
+              "Vrátený tovar je možné zapísať korekciou alebo reklamáciou aj do objednávky, v ktorej výrobok nie je. Spolu potom môže ísť pod nulu a suma sa od objednávky odpočíta.",
+              "Na faktúre výrobok v mínuse byť nemôže. Program pri vystavení ukáže, ktoré objednávky treba opraviť.",
+              "Súpis dodacích listov na nových faktúrach ukazuje pri korekcii alebo reklamácii pôvodnú sumu a v zátvorke zmenu.",
+              "V Nastaveniach objednávok je možné zvoliť Otvorenie objednávky dvojklikom. Jeden klik ju potom označí a zaškrtne a v zozname sa dá pohybovať šípkami. Platí pre Riadkové zobrazenie."
+            ]
+          },
+          {
+            "title": "eFaktúry",
+            "items": [
+              "Keď sieť Peppol doručenie nepotvrdí, eFaktúra má stav Nepotvrdené. Neposielajte ju znova ani nevystavujte novú, okno Stav eFaktúry poradí, čo ďalej.",
+              "Okno Stav eFaktúry povie presnejšie, prečo sa eFaktúra nedoručila, a technické podrobnosti pri nej ostanú aj po zavretí výsledku odoslania.",
+              "Pri zápise Doručené inak rozhoduje dátum dodania, nie dátum vystavenia. eFaktúra za dodanie od 1. 1. 2027 musí ísť cez poštára, aj keď ju vystavíte v decembri."
+            ]
+          },
+          {
+            "title": "Ostatné",
+            "items": [
+              "Riadok pod myšou je v tabuľkách zvýraznený, v objednávke a v sklade aj riadok, do ktorého píšete."
+            ]
+          }
+        ],
+        "fixed_bugs": []
+      }
     }
   ]
 }
