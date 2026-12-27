@@ -1702,6 +1702,45 @@
         ],
         "fixed_bugs": []
       }
+    },
+    {
+      "date": "2026-12-27",
+      "version": "1.3.54",
+      "required": false,
+      "changes": {
+        "warnings": [
+          "Odvodený výrobok, ktorý má v Náplne / posypy alebo Obaly tú istú skladovú kartu ako zdedené cesto, po novom odpočíta zo skladu obe, doteraz len svoju. Ak ste si kvôli tomu upravili množstvo v recepte, opravte ho.",
+          "Recept z viacerých ciest preberá zo zdrojových ciest už len suroviny cesta, nie ich náplne, posypy a obaly."
+        ],
+        "news_sections": [
+          {
+            "title": "Recepty a spotreba",
+            "items": [
+              "Tú istú skladovú kartu je možné dať do viacerých častí receptu, napríklad múku do cesta aj na posyp v záložke Náplne / posypy. Príjem, výdaj a inventúra ostávajú na jednej karte.",
+              "V spotrebe má taká surovina pod kartou riadky cesto a náplň / posyp, každý s plánovaným a vlastným skutočným výdajom. Súčet za kartu sa spočíta sám.",
+              "Recept povie nad surovinami, pre ktoré výrobky platia. Pri odvodenom výrobku ukáže, čo preberá zo základného výrobku, aj s množstvom, a riadok nahradený vlastným je preškrtnutý.",
+              "Výdaj podľa receptov je presnejší, lebo koeficient v recepte sa už nezaokrúhľuje na 4 desatinné miesta. Uložené recepty sa pri aktualizácii prepočítajú, v starších spotrebách sa preto plánovaný výdaj môže líšiť o 0,001."
+            ]
+          },
+          {
+            "title": "Sklad a inventúra",
+            "items": [
+              "Sklad a inventúra ukazujú množstvá na toľko desatinných miest, koľko má skladová karta, aj v tlači. Karte, z ktorej sa za deň spotrebuje menej než asi 50 g, nastavte Počet desatinných miest 4.",
+              "Inventúra sa tlačí cez okno, v ktorom vyberiete Podrobný, Jednoduchý alebo Pracovný súpis, papier na výšku alebo na šírku a písmo, s náhľadom. Pracovný súpis sa dá vytlačiť aj zo zoznamu inventúr."
+            ]
+          },
+          {
+            "title": "Súpisky",
+            "items": [
+              "Pri tlači súpisky Po dodacích listoch ostane nadpis dodacieho listu vždy pri svojej tabuľke a pri Spočítané za predajňu hlavička a názov predajne pri začiatku tabuľky."
+            ]
+          }
+        ],
+        "fixed_bugs": [
+          "Opravený zoznam Opakovaných objednávok, v ktorom sa nová objednávka skopírovaná z Objednávok alebo pridaná tlačidlom + ukázala až po reštarte programu.",
+          "Opravené zamrznutie programu pri tlači súpisky Po dodacích listoch, keď bol dodací list dlhší než strana. Taký dodací list teraz pokračuje na ďalšej strane."
+        ]
+      }
     }
   ]
 }
